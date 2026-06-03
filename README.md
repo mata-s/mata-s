@@ -1,4 +1,4 @@
-# Hi, I'm Makoto Matayoshi 👋
+# Hi, I'm Shinshun Matayoshi 👋
 
 Flutter Developer from Japan.
 
